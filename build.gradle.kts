@@ -30,6 +30,7 @@ dependencies {
     // Spring AI
     implementation(platform("org.springframework.ai:spring-ai-bom:${property("springAiVersion")}"))
     implementation("org.springframework.ai:spring-ai-model")
+    implementation("org.springframework.ai:spring-ai-client-chat")
 
     testImplementation("org.springframework.boot:spring-boot-starter-test")
 }

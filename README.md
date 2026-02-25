@@ -24,7 +24,7 @@ dependencies {
     implementation("com.github.sessioncast.sessioncast-java:sessioncast-spring-boot-starter:1.1.0")
 
     // SessionCast Spring AI integration
-    implementation("com.github.sessioncast:sessioncast-spring-ai:1.0.0")
+    implementation("com.github.sessioncast:sessioncast-spring-ai:1.0.1")
 
     // Spring AI
     implementation(platform("org.springframework.ai:spring-ai-bom:1.0.0"))
