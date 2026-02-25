@@ -1,0 +1,19 @@
+server:
+  port: 8080
+
+sessioncast:
+  relay:
+    url: wss://relay.sessioncast.io/ws
+    token: ${SESSIONCAST_TOKEN:agt_your_token_here}
+  agent:
+    machine-id: ${HOSTNAME:sample-spring-ai}
+    label: "Spring AI Sample"
+    auto-connect: true
+
+spring:
+  ai:
+    sessioncast:
+      chat:
+        enabled: true
+        # model, temperature, max-tokens are optional
+        # CLI agent's default model will be used if omitted

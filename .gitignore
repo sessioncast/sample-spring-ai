@@ -1,0 +1,11 @@
+.gradle/
+build/
+!gradle/wrapper/
+*.iml
+.idea/
+out/
+*.class
+*.jar
+*.war
+*.log
+.env
